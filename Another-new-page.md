@@ -1,0 +1,1 @@
+But it won't be new for long; it will age.
